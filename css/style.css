@@ -1,0 +1,867 @@
+
+/* =================================
+   1. CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #202124;
+}
+
+::selection {
+    background-color: #d2e3fc;
+    color: #174ea6;
+}
+
+
+/* =================================
+   2. ESTRUTURA PRINCIPAL
+================================= */
+
+.portfolio {
+    display: flex;
+    max-width: 1100px;
+    min-height: 600px;
+    margin: 60px auto;
+    gap: 60px;
+    padding: 20px;
+}
+
+
+/* =================================
+   3. ÁREA DO PERFIL
+================================= */
+
+.profile {
+    width: 280px;
+    flex-shrink: 0;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.profile-photo {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 50%;
+}
+
+.profile h1 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.profile p {
+    color: #5f6368;
+    font-size: 14px;
+}
+
+.profile .description {
+    color: #777777;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 8px;
+}
+
+
+/* =================================
+   4. MENU DE NAVEGAÇÃO
+================================= */
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.navigation button {
+    width: 100%;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    color: #5f6368;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.navigation button:hover {
+    background-color: #f1f3f4;
+    color: #202124;
+}
+
+.navigation button.active {
+    background-color: #f1f3f4;
+    color: #202124;
+    font-weight: 600;
+}
+
+
+/* =================================
+   5. ÁREA DE CONTEÚDO
+================================= */
+
+.content {
+    flex: 1;
+    min-width: 0;
+    min-height: 600px;
+    padding: 40px;
+    background-color: #fafafa;
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+.content h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.content p {
+    color: #5f6368;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   6. CABEÇALHO DAS SEÇÕES
+================================= */
+
+.section-header {
+    margin-bottom: 30px;
+}
+
+.section-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #777777;
+    font-weight: bold;
+}
+
+.section-header h2 {
+    font-size: 26px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.section-header p {
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+
+/* =================================
+   7. SEÇÃO SOBRE MIM
+================================= */
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.about-text p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #5f6368;
+}
+
+.about-highlight {
+    padding: 22px;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+}
+
+.about-highlight h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+    color: #202124;
+}
+
+.about-highlight p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #5f6368;
+}
+
+
+/* =================================
+   8. SEÇÃO DE SKILLS
+================================= */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    min-width: 0;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    padding: 24px;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    border-color: #d2d2d2;
+    transform: translateY(-3px);
+}
+
+.skill-card h3 {
+    font-size: 16px;
+    margin-bottom: 18px;
+    color: #202124;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.skill-tags span {
+    background-color: #f1f3f4;
+    color: #3c4043;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.skill-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #5f6368;
+}
+
+
+/* =================================
+   9. SEÇÃO DE PROJETOS
+================================= */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    min-width: 0;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: #d0d0d0;
+}
+
+.project-image {
+    height: 145px;
+    background-color: #eeeeee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777777;
+    font-size: 13px;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-category {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #777777;
+    font-weight: bold;
+}
+
+.project-info h3 {
+    font-size: 17px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.project-info p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #5f6368;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 16px;
+}
+
+.project-tags span {
+    background-color: #f1f3f4;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    color: #3c4043;
+}
+
+
+/* =================================
+   10. FORMAÇÃO ACADÊMICA
+================================= */
+
+.education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.education-card {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    padding: 26px;
+    transition: 0.3s ease;
+}
+
+.education-card:hover {
+    border-color: #d2d2d2;
+    transform: translateY(-3px);
+}
+
+.education-status {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: #1967d2;
+    background-color: #e8f0fe;
+    padding: 7px 11px;
+    border-radius: 20px;
+    margin-bottom: 18px;
+}
+
+.education-card h3 {
+    font-size: 19px;
+    color: #202124;
+    margin-bottom: 12px;
+}
+
+.education-institution {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.education-description {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #5f6368;
+}
+
+.education-period {
+    display: block;
+    margin-top: 18px;
+    font-size: 12px;
+    color: #777777;
+}
+
+
+/* =================================
+   11. CURSOS E CAPACITAÇÕES
+================================= */
+
+.courses-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.course-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    padding: 22px;
+    transition: 0.3s ease;
+}
+
+.course-card:hover {
+    border-color: #d2d2d2;
+    transform: translateY(-3px);
+}
+
+.course-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    background-color: #f1f3f4;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5f6368;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.course-category {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #777777;
+    font-weight: bold;
+}
+
+.course-info h3 {
+    font-size: 16px;
+    margin-top: 9px;
+    margin-bottom: 9px;
+}
+
+.course-info p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #5f6368;
+}
+
+
+/* =================================
+   12. CERTIFICADOS
+================================= */
+
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.certificate-card {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    padding: 22px;
+    transition: 0.3s ease;
+}
+
+.certificate-card:hover {
+    border-color: #d2d2d2;
+    transform: translateY(-3px);
+}
+
+.certificate-icon {
+    width: 45px;
+    height: 45px;
+    background-color: #f1f3f4;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5f6368;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.certificate-category {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #777777;
+    font-weight: bold;
+}
+
+.certificate-info h3 {
+    font-size: 16px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.certificate-info p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #5f6368;
+}
+
+
+/* =================================
+   13. EXPERIÊNCIAS
+================================= */
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.experience-card {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    padding: 24px;
+    transition: 0.3s ease;
+}
+
+.experience-card:hover {
+    border-color: #d2d2d2;
+    transform: translateY(-3px);
+}
+
+.experience-type {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: #777777;
+    margin-bottom: 12px;
+}
+
+.experience-card h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #202124;
+}
+
+.experience-card h4 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #5f6368;
+    margin-bottom: 14px;
+}
+
+.experience-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #5f6368;
+    margin-bottom: 16px;
+}
+
+.experience-period {
+    font-size: 11px;
+    color: #777777;
+    background-color: #f1f3f4;
+    padding: 6px 10px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+
+/* =================================
+   14. CONTATO
+================================= */
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    border-color: #d2d2d2;
+    transform: translateY(-3px);
+}
+
+.contact-icon {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f1f3f4;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    color: #5f6368;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-info span {
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: #777777;
+}
+
+.contact-info h3 {
+    font-size: 14px;
+    margin: 5px 0;
+    overflow-wrap: anywhere;
+}
+
+.contact-info p {
+    font-size: 12px;
+    color: #777777;
+}
+
+.contact-arrow {
+    font-size: 20px;
+    color: #777777;
+}
+
+.contact-message {
+    margin-top: 30px;
+    padding: 22px;
+    background-color: #f8f9fa;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.contact-message p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #5f6368;
+}
+
+
+/* =================================
+   15. RESPONSIVIDADE
+================================= */
+
+@media (max-width: 768px) {
+
+    .portfolio {
+        flex-direction: column;
+        margin: 20px auto;
+        gap: 30px;
+    }
+
+    .profile {
+        width: 100%;
+    }
+
+    .navigation {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content {
+        padding: 25px;
+        min-height: 450px;
+    }
+
+    .skills-grid,
+    .projects-grid,
+    .certificates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .skill-card,
+    .project-card {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .portfolio {
+        padding: 12px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .contact-card {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .contact-info h3 {
+        font-size: 12px;
+    }
+
+    .experience-card,
+    .education-card,
+    .course-card,
+    .certificate-card {
+        padding: 18px;
+    }
+
+    /*ajudastando os cards*/
+
+    .project-card{
+        display: flex;
+        flex-direction: column;
+        min-height: 340px;
+}
+
+    .project-info{
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .project-top{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .project-info h3{
+        min-height: 48px;
+    }
+
+    .project-tags{
+        margin-top: auto;
+        padding-top: 18px;
+        margin-bottom: 16px;
+    }
+
+    .project-status{
+        align-self: flex-start;
+        margin-top: 4px;
+        font-size: 11px;
+        color: #5f6368;
+        background-color: #f1f3f4;
+        padding: 7px 12px;
+        border-radius: 20px;
+    }
+
+    .project-status.status-progress{
+        color: #6941a5;
+        background-color: #f1eafb;
+    }
+ 
+
+    /*icone das tecnologias*/
+
+    .tech-tag{
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 8px 11px;
+        background-color: #f5f5f7;
+        border: 1px solid #eeeeee;
+        border-radius: 9px;
+        color: #3c4043;
+        font-size: 12px;
+        transition: 0.25s ease;
+    }
+
+    .tech-tag:hover{
+        background-color: #eeeeF3;
+        transform: translateY(-2px);
+    }
+
+    .tech-tag img{
+        width: 17px;
+        height: 17px;
+        object-fit: contain;
+    }
+
+    .tech-text{
+        font-weight: 600;
+    }
+
+    .skill-card{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .skill-card .skill-tags{
+        margin-bottom: 18px;
+    }
+
+    .skill-card > p{
+        margin-top: auto;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   }
+
